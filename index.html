@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galactic Zoo - Discover Cosmic Creatures</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">🪐 Galactic Zoo</div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/gallery.html">Gallery</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Discover Cosmic Creatures</h1>
+      <p>Explore the universe's most exotic animals from distant galaxies</p>
+      <div class="hero-buttons">
+        <a href="pages/gallerry.html" class="btn btn-primary">View Gallery</a>
+        <button id="calc-toggle" class="btn btn-secondary">Buy Tickets</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://via.placeholder.com/600x400/4A90E2/FFFFFF?text=🌌+Galactic+Zoo" alt="Galactic Zoo">
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="container">
+      <h2>Featured Creatures</h2>
+      <div class="creatures-grid">
+        <div class="creature-card">
+          <img src="https://via.placeholder.com/300x200/FF6B6B/FFFFFF?text=Quantum+Lion" alt="Quantum Lion">
+          <h3>Quantum Lion</h3>
+          <p>Shifts between dimensions while hunting</p>
+        </div>
+        <div class="creature-card">
+          <img src="https://via.placeholder.com/300x200/4ECDC4/FFFFFF?text=Nebula+Tiger" alt="Nebula Tiger">
+          <h3>Nebula Tiger</h3>
+          <p>Leaves stardust trails when it runs</p>
+        </div>
+        <div class="creature-card">
+          <img src="https://via.placeholder.com/300x200/45B7D1/FFFFFF?text=Cosmic+Bear" alt="Cosmic Bear">
+          <h3>Cosmic Bear</h3>
+          <p>Hibernates in black holes</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="calculator-section" id="calculator">
+    <div class="container">
+      <h2>Ticket Calculator</h2>
+      <div class="calc-controls">
+        <button id="plus" class="calc-btn">+</button>
+        <span class="calc-display" id="total">0 tickets</span>
+        <button id="minus" class="calc-btn">-</button>
+      </div>
+      <div class="visitor-counter">
+        <button id="increment">Visitors: <span id="count">0</span></button>
+      </div>
+      <div class="calc-price">$<span id="price">0</span></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      © 2026 Galactic Zoo. Explore the universe.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
